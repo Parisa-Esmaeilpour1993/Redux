@@ -1,0 +1,1 @@
+export const API_URL = "https://676d4ea00e299dd2ddff1999.mockapi.io/Tasks"
